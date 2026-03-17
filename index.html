@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FR-CAN PRO | Agence de Recrutement France-Canada</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        .gradient-canada { background: linear-gradient(135deg, #1e3a8a 0%, #b91c1c 100%); }
+        .text-gradient { background: linear-gradient(to right, #1e3a8a, #b91c1c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-slate-900">
+
+    <!-- BARRE DE NAVIGATION -->
+    <nav class="fixed w-full z-50 bg-white/95 shadow-md backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-passport text-red-600 text-3xl"></i>
+                <span class="text-2xl font-black text-blue-900 tracking-tighter uppercase">FR-CAN <span class="text-red-600">PRO</span></span>
+            </div>
+            <div class="hidden lg:flex space-x-8 font-bold text-sm uppercase tracking-widest">
+                <a href="#accueil" class="hover:text-red-600 transition">Accueil</a>
+                <a href="#missions" class="hover:text-red-600 transition">Missions</a>
+                <a href="#sans-diplome" class="hover:text-red-600 transition">Profils sans diplômes</a>
+                <a href="#faq" class="hover:text-red-600 transition">FAQ</a>
+                <a href="#inscription" class="bg-blue-900 text-white px-6 py-2 rounded-full hover:bg-red-600 transition shadow-lg">Postuler</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECTION 1 : ACCUEIL (HERO) -->
+    <section id="accueil" class="relative min-h-screen flex items-center pt-20 bg-slate-900 overflow-hidden">
+        <div class="absolute inset-0 opacity-40">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80" alt="Canada" class="w-full h-full object-cover">
+        </div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10 grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <span class="inline-block bg-red-600 text-white px-4 py-1 rounded-full text-xs font-bold uppercase mb-4 tracking-widest">Partenariat Europe - Canada</span>
+                <h1 class="text-5xl md:text-7xl font-black text-white leading-[1.1] mb-6">
+                    L'Avenir au Canada <br><span class="text-red-500">Accessible à tous.</span>
+                </h1>
+                <p class="text-xl text-slate-300 mb-10 leading-relaxed border-l-4 border-red-600 pl-6">
+                    Diplômé ou non, votre motivation est votre plus grand atout. Nous sommes une agence française qui vous trouve un emploi et gère votre visa canadien de A à Z.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#inscription" class="bg-white text-blue-900 px-10 py-5 rounded-2xl font-black text-xl hover:bg-red-600 hover:text-white transition-all shadow-2xl">DÉPOSER MON DOSSIER</a>
+                    <a href="#missions" class="border-2 border-white text-white px-10 py-5 rounded-2xl font-bold text-lg hover:bg-white/10 transition">NOTRE ACCOMPAGNEMENT</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2 : NOS MISSIONS & EXPERTISE -->
+    <section id="missions" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-black text-blue-900 uppercase italic">Un Pont entre deux Continents</h2>
+            <p class="mt-4 text-gray-500 text-lg">Pourquoi des milliers de candidats nous font confiance ?</p>
+            <div class="h-1.5 w-32 bg-red-600 mx-auto mt-6 rounded-full"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+            <div class="p-10 bg-slate-50 rounded-3xl border border-slate-100 hover:shadow-2xl transition" data-aos="fade-up">
+                <i class="fas fa-building-columns text-4xl text-blue-900 mb-6"></i>
+                <h3 class="text-2xl font-black mb-4">Agence Française</h3>
+                <p class="text-slate-600 leading-relaxed">Situés en France, nous respectons les normes européennes strictes pour garantir la sécurité de votre dossier et de vos informations.</p>
+            </div>
+            <div class="p-10 bg-slate-50 rounded-3xl border border-slate-100 hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="100">
+                <i class="fas fa-handshake-angle text-4xl text-red-600 mb-6"></i>
+                <h3 class="text-2xl font-black mb-4">Partenaires au Canada</h3>
+                <p class="text-slate-600 leading-relaxed">Nos agences partenaires au Québec et en Ontario travaillent main dans la main avec des employeurs qui recrutent activement.</p>
+            </div>
+            <div class="p-10 bg-slate-50 rounded-3xl border border-slate-100 hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-file-signature text-4xl text-blue-900 mb-6"></i>
+                <h3 class="text-2xl font-black mb-4">Zéro Tracas Administratif</h3>
+                <p class="text-slate-600 leading-relaxed">Contrat de travail, demande d'EIMT, permis de travail... Notre équipe s'occupe de toute la paperasse pour vous.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3 : RASSURER LES SANS-DIPLÔMES (NOUVEAU) -->
+    <section id="sans-diplome" class="py-24 bg-blue-900 text-white overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-right">
+                <h2 class="text-4xl md:text-5xl font-black mb-8 uppercase italic leading-tight">Aucun diplôme ? <br><span class="text-red-500">Aucun problème.</span></h2>
+                <p class="text-xl text-blue-100 mb-8 leading-relaxed">
+                    Le Canada ne cherche pas que des ingénieurs. Il y a un besoin immense de main-d'œuvre courageuse et motivée dans des secteurs accessibles à tous.
+                </p>
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-4 bg-white/10 p-4 rounded-xl">
+                        <i class="fas fa-check-circle text-green-400 text-2xl"></i>
+                        <span class="font-bold">L'expérience de terrain est votre diplôme au Canada.</span>
+                    </div>
+                    <div class="flex items-center space-x-4 bg-white/10 p-4 rounded-xl">
+                        <i class="fas fa-check-circle text-green-400 text-2xl"></i>
+                        <span class="font-bold">Secteurs : Transport, BTP, Agroalimentaire, Manutention.</span>
+                    </div>
+                    <div class="flex items-center space-x-4 bg-white/10 p-4 rounded-xl">
+                        <i class="fas fa-check-circle text-green-400 text-2xl"></i>
+                        <span class="font-bold">Formation gratuite offerte sur place par certains employeurs.</span>
+                    </div>
+                </div>
+            </div>
+           <div class="relative" data-aos="fade-left">
+    <!-- J'ai changé le lien pour un lien plus fiable ici -->
+    <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Opportunités de travail" class="rounded-[2.5rem] shadow-2xl relative z-10">
+    <div class="absolute -top-10 -right-10 w-40 h-40 bg-red-600 rounded-full blur-3xl opacity-50"></div>
+</div>
+        </div>
+    </section>
+
+    <!-- SECTION 4 : FAQ (DÉTAILLER POUR LA CONFIANCE) -->
+    <section id="faq" class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-4xl font-black text-center text-blue-900 mb-16 uppercase italic">Vos Questions, Nos Réponses</h2>
+            <div class="space-y-6">
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100">
+                    <h4 class="font-black text-lg mb-2">Est-ce que je dois payer pour postuler ?</h4>
+                    <p class="text-slate-600">Non. Le dépôt de votre CV et l'analyse de votre profil par notre agence française sont entièrement gratuits.</p>
+                </div>
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100">
+                    <h4 class="font-black text-lg mb-2">Combien de temps prend le processus ?</h4>
+                    <p class="text-slate-600">En moyenne, entre 4 et 8 mois selon le secteur d'activité et la rapidité du traitement gouvernemental canadien.</p>
+                </div>
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100">
+                    <h4 class="font-black text-lg mb-2">Puis-je partir avec ma famille ?</h4>
+                    <p class="text-slate-600">Oui ! Certains contrats de travail permettent de parrainer votre conjoint(e) et vos enfants pour qu'ils vous accompagnent.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5 : FORMULAIRE D'INSCRIPTION DÉTAILLÉ -->
+    <section id="inscription" class="py-24 bg-slate-100">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden flex flex-col lg:flex-row border-4 border-white" data-aos="zoom-in">
+                
+                <div class="lg:w-2/5 gradient-canada p-12 text-white">
+                    <h2 class="text-4xl font-black mb-8 leading-tight uppercase italic">Dossier de Candidature</h2>
+                    <p class="text-blue-100 mb-10 text-lg">Votre dossier est transmis en priorité à nos recruteurs dès réception.</p>
+                    
+                    <div class="space-y-6 text-sm font-bold uppercase tracking-widest">
+                        <div class="flex items-center"><i class="fas fa-shield-halved mr-3 text-red-400"></i> Données sécurisées</div>
+                        <div class="flex items-center"><i class="fas fa-headset mr-3 text-red-400"></i> Support 7j/7</div>
+                        <div class="flex items-center"><i class="fas fa-clock mr-3 text-red-400"></i> Analyse sous 48h</div>
+                    </div>
+                </div>
+
+                <div class="lg:w-3/5 p-10 md:p-14">
+                    <form name="recrutement" method="POST" data-netlify="true" enctype="multipart/form-data"></form>
+<input type="hidden" name="form-name" value="recrutement">
+                    <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-xs font-black text-slate-400 uppercase mb-2">Nom</label>
+                                <input type="text"  name="nom" placeholder="Dupont" required class="w-full p-4 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-black text-slate-400 uppercase mb-2">Prénom</label>
+                                <input type="text"  name="nom" name="prenom" placeholder="Jean" required class="w-full p-4 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 outline-none transition">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-black text-slate-400 uppercase mb-2 tracking-widest">Numéro de téléphone (WhatsApp recommandé)</label>
+                            <input type="tel" name="telephone" placeholder="+33 6 00 00 00 00" required class="w-full p-4 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 outline-none transition">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-black text-slate-400 uppercase mb-2">Votre Email</label>
+                            <input type="email" name="cv"  placeholder="jean.dupont@email.com" required class="w-full p-4 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 outline-none transition">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-black text-slate-400 uppercase mb-2">Niveau d'études (Rassurez-vous, c'est pour l'orientation)</label>
+                            <select class="w-full p-4 bg-slate-50 border border-slate-200 rounded-xl focus:border-blue-900 outline-none transition font-medium">
+                                <option>Aucun diplôme (Expérience seulement)</option>
+                                <option>CAP / BEP / Lycée</option>
+                                <option>Baccalauréat</option>
+                                <option>Bac+2 / BTS / DUT</option>
+                                <option>Bac+3 et plus (Université)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-black text-slate-400 uppercase mb-2">Votre CV (PDF)</label>
+                            <div id="dropZone" class="border-2 border-dashed border-slate-300 rounded-2xl p-8 text-center hover:border-blue-900 transition-all cursor-pointer relative bg-slate-50">
+                                <input type="file" id="cvInput" name="cv" accept=".pdf" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer" required>
+                                <div id="dropZoneContent">
+                                    <i class="fas fa-file-pdf text-4xl text-slate-300 mb-3"></i>
+                                    <p class="text-slate-500 font-bold">Sélectionnez votre fichier</p>
+                                    <p class="text-xs text-slate-400 mt-2 uppercase">PDF uniquement - Max 10 Mo</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="w-full bg-blue-900 text-white py-5 rounded-2xl font-black text-xl hover:bg-red-600 shadow-xl transition-all">
+                            ENVOYER MA CANDIDATURE
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6 text-center lg:text-left grid lg:grid-cols-3 gap-12">
+            <div>
+                <span class="text-3xl font-black uppercase mb-6 block tracking-tighter">FR-CAN <span class="text-red-600">PRO</span></span>
+                <p class="text-slate-500 leading-relaxed italic">"Le talent n'a pas de frontières, nous ne faisons qu'en ouvrir les portes."</p>
+            </div>
+            <div>
+                <h4 class="font-black uppercase text-sm mb-6 tracking-widest text-red-500">Bureaux</h4>
+                <p class="text-slate-400 mb-2 font-bold uppercase"><i class="fas fa-location-dot mr-2"></i> Paris, France</p>
+                <p class="text-slate-400 mb-2 font-bold uppercase"><i class="fas fa-location-dot mr-2"></i> Montréal, Canada</p>
+            </div>
+            <div>
+                <h4 class="font-black uppercase text-sm mb-6 tracking-widest text-red-500">Contact</h4>
+                <p class="text-slate-400 mb-2 font-bold"><i class="fas fa-envelope mr-2"></i> contact@fr-can-pro.com</p>
+                <div class="flex space-x-4 mt-6 justify-center lg:justify-start">
+                </div>
+            </div>
+        </div>
+        <div class="mt-16 text-center text-slate-700 text-[10px] font-black uppercase tracking-[0.4em] border-t border-slate-800 pt-8">
+            © 2024 FR-CAN PRO SERVICES. ENREGISTRÉ AU RÉPERTOIRE DES ENTREPRISES DE FRANCE.
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        const cvInput = document.getElementById('cvInput');
+        const dropZone = document.getElementById('dropZone');
+        const dropZoneContent = document.getElementById('dropZoneContent');
+
+        cvInput.addEventListener('change', function() {
+            if (this.files.length > 0) {
+                dropZone.classList.add('bg-green-50', 'border-green-500');
+                dropZoneContent.innerHTML = `
+                    <i class="fas fa-check-circle text-4xl text-green-500 mb-3"></i>
+                    <p class="text-green-800 font-black">Fichier Prêt !</p>
+                    <p class="text-slate-500 text-xs">${this.files[0].name}</p>
+                `;
+            }
+        });
+
+        document.getElementById('proForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert("✅ Dossier reçu avec succès ! Un conseiller de notre agence française vous contactera sur votre numéro de téléphone dans les 48h.");
+        });
+    </script>
+
+</body>
+</html>
